@@ -4,7 +4,8 @@
 An enterprise-grade, privacy-first automation pipeline designed to extract bill and invoice data from scanned documents, mobile snapshots, and messy receipts, and autofill them directly into web-based ERP systems (SAP, Oracle, Odoo, QuickBooks, custom web forms).
 
 Combines ultra-fast local CPU inference (**RapidOCR / PP-OCR**) with a multi-provider fallback cascade (**Google Gemini $\rightarrow$ Groq Vision $\rightarrow$ OpenRouter**) and a modern **Manifest V3 browser extension**.
-
+---
+Link to use : https://microsoftedge.microsoft.com/addons/detail/invoice-to-erp-assistant/dkmfcjolfbfpjbkaclpfdloibpcceojj
 ---
 
 ## 📑 Table of Contents
